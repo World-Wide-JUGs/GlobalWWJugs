@@ -2,16 +2,16 @@
 name: "Discord Java Community"
 country: Worldwide
 website: https://discordjug.net/
-location: 40.7128, -74.0060
-founded_date:
-email:
+location: -84, 0
+founded_date: 2020-02-06
+email: contact@discordjug.net
 calendar:
 meetup:
 twitter:
 mastodon:
 bluesky:
 facebook:
-github:
+github: Java-Discord
 instagram:
 linkedin:
 telegram:
